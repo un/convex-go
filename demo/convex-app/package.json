@@ -8,7 +8,7 @@
     "deploy": "convex deploy"
   },
   "dependencies": {
-    "convex": "^1.26.1"
+    "convex": "^1.48.0"
   },
   "devDependencies": {
     "typescript": "^5.9.2"
